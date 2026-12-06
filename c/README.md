@@ -23,6 +23,12 @@ This folder contains my Data Structures and Algorithms practice programs written
 | `27_stack_PeekOpretion.c` | Stack `peek(i)`: read the value at a position counted from the top, without removing it |
 | `28_StackOpretion_StackTop_StackBottom.c` | `stackTop` and `stackBottom`: read the top and bottom values of the stack |
 Each file is a separate program. Compile and run one at a time.
+| `30_StackInLinkedList.c` | Linked-list stack: push, pop, empty/full checks, and traversal |
+| `30_StackInLinkedList2.c` | Linked-list stack using a global `top`: push, pop, and traversal |
+| `31_Stack_LinkedList_OtherOpretion.c` | Linked-list stack with `peek(position)` from the top |
+| `32_ParenthesisMatching.c` | Check balanced `(` and `)` using a character stack |
+| `33_MultiParenthesis.c` | Intended to check nested `()`, `[]`, and `{}` |
+
 
 ## Compile and run
 
@@ -63,3 +69,7 @@ Replace the source filename to compile another program. `timecomplx/problem2.c` 
 - These programs are for learning and practicing DSA concepts.
 - `27_stack_PeekOpretion.c`: `peek` only checks that the position isn't past the bottom of the stack. It doesn't reject 0 or negative positions, so `peek(sp, 0)` reads a slot above the top.
 - `28_StackOpretion_StackTop_StackBottom.c`: `stackTop` and `stackBottom` don't check for an empty stack. Calling `stackTop` on an empty stack reads `arr[-1]`, which is undefined behaviour. The Java version adds the check.
+- The linked-list stack programs test `isFull` by making a temporary `malloc` call. A successful check does not guarantee that the next allocation in `push` will succeed; the Java linked-list versions do not include `isFull`.
+- `30_StackInLinkedList.c`, `30_StackInLinkedList2.c`, and `31_Stack_LinkedList_OtherOpretion.c` print an underflow message but do not return a value from `pop` when the stack is empty.
+- `31_Stack_LinkedList_OtherOpretion.c` does not reject `peek` positions of 0 or less; those positions return the top value. Its Java version validates the position.
+- `33_MultiParenthesis.c` has conditions such as `exp[i] == '(' || '{' || '['`; these are always true because the nonzero character constants are treated as true. The Java version checks each bracket explicitly and handles nesting and bracket types correctly.
