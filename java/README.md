@@ -22,6 +22,11 @@ This folder contains Java versions of my Data Structures and Algorithms practice
 | `StackOperation.java` | Stack class with `isFull`, `isEmpty`, `push`, `pop`, plus a `count()` method |
 | `StackPeekOperation.java` | Stack `peek(i)` from the top, plus `search(val)` and `display()` |
 | `StackTopBottom.java` | `stackTop()` and `stackBottom()` with empty-stack checks, plus `clear()` |
+| `StackInLinkedList.java` | Linked-list stack with instance-owned `top`, `push`, `pop`, and traversal |
+| `StackInLinkedList2.java` | Linked-list stack using a static `top` and static methods, mirroring the C global version |
+| `StackLinkedListOperations.java` | Linked-list stack with checked `peek(position)`, `search`, and traversal |
+| `ParenthesisMatching.java` | Checks matching `()` using `Deque` and `ArrayDeque` |
+| `MultiParenthesisMatching.java` | Checks correctly nested `()`, `[]`, and `{}` using `Deque` and `ArrayDeque` |
 
 
 Each Java file is a standalone program with its own `main` method.
@@ -58,7 +63,9 @@ Replace the class name with another program to run it. `ArrayADT` reads two inte
 - Private fields with a constructor that sets up the stack
 - `arr[++top]` and `arr[top--]` to change `top` and use it in one step
 - `Arrays.toString` and `Arrays.copyOf` to print part of an array
-
+- `Deque` / `ArrayDeque` as a built-in LIFO stack for delimiter matching
+- Exceptions for stack underflow and invalid `peek` positions
+- `Scanner` with try-with-resources for reading an expression and closing input safely
 
 The manual implementations are included so I can learn how the algorithms work before relying on Java’s built-in collections.
 
@@ -73,3 +80,15 @@ The manual implementations are included so I can learn how the algorithms work b
 ## Translation notes
 
 Some Java versions include safety checks or corrections, noted in their source code. For example, `ArrayDeletion.java` performs an actual deletion, while the supplied C version writes a value into the deleted position. The corrected doubly linked-list example also fixes a cycle and disconnected node in the original C code.The stack programs add checks the C versions lack: `peek` rejects positions of 0 or less, and `stackTop` and `stackBottom` handle an empty stack instead of reading outside the array. The extra methods (`count`, `search`, `display`, `clear`) are additions and aren't in the C files.
+
+- The linked-list stack versions use node references and do not have a fixed capacity, so they omit the C `isFull` memory-allocation probe. Empty `pop` and invalid `peek` requests are handled with exceptions. The multi-parenthesis Java version corrects the always-true C conditions and checks bracket type and nesting. In `StackLinkedListOperations.java`, `peek` positions start at 1 from the top and the added `search` returns the matching position from the top, or `-1` if the value is not present.
+
+The delimiter-checking programs run with:
+
+```powershell
+javac .\ParenthesisMatching.java
+java ParenthesisMatching
+
+javac .\MultiParenthesisMatching.java
+java MultiParenthesisMatching
+```
