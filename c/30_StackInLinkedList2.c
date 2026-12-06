@@ -1,0 +1,92 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+struct Node * top = NULL;
+struct Node
+{
+    int data;
+    struct Node * next;
+};
+void LinkedListTraversal(struct Node *ptr)
+{
+    while (ptr != NULL)
+    {
+
+        printf("Element: %d\n", ptr->data);
+        ptr = ptr->next;
+    }
+}
+
+int isEmpty(struct Node * top ){
+    if (top == NULL)
+    {
+        return 1;
+    }
+    else{
+        return 0;
+    }
+    
+
+}
+int isFull(struct Node * top){
+        struct Node * p = (struct Node *) malloc (sizeof(struct Node ));
+        if (p == NULL)
+        {
+            return 1;
+        }
+        else{
+            free(p);
+            return 0;
+        }
+        
+
+}
+struct Node* push(struct Node * top , int x){
+    if (isFull(top))
+    {
+        printf("Stack OverFlow\n");
+        return top;
+    }
+    else{
+        struct Node * n = (struct Node *) malloc (sizeof(struct Node));
+        n -> data = x;
+        n -> next = top;
+        top = n;
+        return n;
+    }
+}
+int pop(struct Node * tp){
+if (isEmpty(tp))
+{
+    printf("Stack Underflow\n");
+
+}else
+{
+struct Node * n = tp;
+    top = (tp) ->next;
+    int x = n -> data;
+    free(n);
+    return x;
+
+}
+
+
+
+}
+
+
+int main(){
+    
+    top = push(top,78);
+    top = push(top,7);
+    top = push(top,8);
+    LinkedListTraversal(top);
+        printf("\n");
+        printf("\n");
+printf("After pop\n");
+printf("\n");
+ int elment = pop(top);
+ printf("poped element is %d\n",elment);
+    LinkedListTraversal(top);
+    return 0;
+}
