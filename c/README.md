@@ -28,7 +28,7 @@ Each file is a separate program. Compile and run one at a time.
 | `31_Stack_LinkedList_OtherOpretion.c` | Linked-list stack with `peek(position)` from the top |
 | `32_ParenthesisMatching.c` | Check balanced `(` and `)` using a character stack |
 | `33_MultiParenthesis.c` | Intended to check nested `()`, `[]`, and `{}` |
-
+| `37_InfixToPostfix.c` | Converts infix expressions with single-character operands and `+`, `-`, `*`, `/` to postfix using a stack |
 
 ## Compile and run
 
@@ -73,3 +73,4 @@ Replace the source filename to compile another program. `timecomplx/problem2.c` 
 - `30_StackInLinkedList.c`, `30_StackInLinkedList2.c`, and `31_Stack_LinkedList_OtherOpretion.c` print an underflow message but do not return a value from `pop` when the stack is empty.
 - `31_Stack_LinkedList_OtherOpretion.c` does not reject `peek` positions of 0 or less; those positions return the top value. Its Java version validates the position.
 - `33_MultiParenthesis.c` has conditions such as `exp[i] == '(' || '{' || '['`; these are always true because the nonzero character constants are treated as true. The Java version checks each bracket explicitly and handles nesting and bracket types correctly.
+- `37_InfixToPostfix.c` does not handle parentheses or whitespace. It treats every character other than `+`, `-`, `*`, and `/` as an operand, so it is intended for simple expressions with one-character operands.
