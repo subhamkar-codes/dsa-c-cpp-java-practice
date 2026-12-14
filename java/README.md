@@ -28,7 +28,7 @@ This folder contains Java versions of my Data Structures and Algorithms practice
 | `ParenthesisMatching.java` | Checks matching `()` using `Deque` and `ArrayDeque` |
 | `MultiParenthesisMatching.java` | Checks correctly nested `()`, `[]`, and `{}` using `Deque` and `ArrayDeque` |
 | `InfixToPostfix.java` | Converts infix expressions to postfix using a character stack; supports parentheses, whitespace, and `+`, `-`, `*`, `/` |
-
+| `QueueUsingArray.java` | Linear array-based queue with `enqueue`, `dequeue`, `isEmpty`, `isFull`, `peekFront`, `count`, and `display` |
 
 Each Java file is a standalone program with its own `main` method.
 
@@ -68,6 +68,7 @@ Replace the class name with another program to run it. `ArrayADT` reads two inte
 - Exceptions for stack underflow and invalid `peek` positions
 - `Scanner` with try-with-resources for reading an expression and closing input safely
 - `StringBuilder`, `Character` helpers, a custom character stack, `Scanner`, and try-with-resources
+- Encapsulated queue state, constructor validation, boolean enqueue results, and exceptions for empty-queue access
 
 
 The manual implementations are included so I can learn how the algorithms work before relying on Java’s built-in collections.
@@ -88,6 +89,8 @@ Some Java versions include safety checks or corrections, noted in their source c
 
 - `InfixToPostfix.java` extends the C example with parentheses, ignored whitespace, and clear errors for unsupported characters or unmatched parentheses. It still uses one-character operands; operators are binary and only `+`, `-`, `*`, and `/` are supported. Conversion takes O(n) time and O(n) extra space.
 
+- `QueueUsingArray.java` follows the C program's linear queue behavior, so it does not reuse vacated array positions. It adds `peekFront`, `count`, and `display`; `enqueue` reports a full queue with `false`, while `dequeue` and `peekFront` throw `NoSuchElementException` when the queue is empty. Enqueue, dequeue, peek, and count take O(1) time; display takes O(n); storage is O(capacity).
+
 
 The delimiter-checking programs run with:
 
@@ -97,4 +100,8 @@ java ParenthesisMatching
 
 javac .\MultiParenthesisMatching.java
 java MultiParenthesisMatching
+
+javac .\QueueUsingArray.java
+java QueueUsingArray
+
 ```
