@@ -30,6 +30,7 @@ Each file is a separate program. Compile and run one at a time.
 | `33_MultiParenthesis.c` | Intended to check nested `()`, `[]`, and `{}` |
 | `37_InfixToPostfix.c` | Converts infix expressions with single-character operands and `+`, `-`, `*`, `/` to postfix using a stack |
 | `41_QueueUsingArray.c` | Linear array-based queue with `enqueue`, `dequeue`, `isEmpty`, and `isFull` |
+| `44_CircularQueue.c` | Circular array queue with `enqueue`, `dequeue`, `isEmpty`, and `isFull` |
 
 ## Compile and run
 
@@ -76,3 +77,4 @@ Replace the source filename to compile another program. `timecomplx/problem2.c` 
 - `33_MultiParenthesis.c` has conditions such as `exp[i] == '(' || '{' || '['`; these are always true because the nonzero character constants are treated as true. The Java version checks each bracket explicitly and handles nesting and bracket types correctly.
 - `37_InfixToPostfix.c` does not handle parentheses or whitespace. It treats every character other than `+`, `-`, `*`, and `/` as an operand, so it is intended for simple expressions with one-character operands.
 - `41_QueueUsingArray.c` implements a linear queue. Dequeued positions at the beginning are not reused; once `rear` reaches the final array index, the queue reports full even if earlier positions are vacant. The allocated array should also be released with `free(q.arr)` before `main` returns.
+| `44_CircularQueue.c` | Circular array queue with `enqueue`, `dequeue`, `isEmpty`, and `isFull` |
