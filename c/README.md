@@ -31,6 +31,8 @@ Each file is a separate program. Compile and run one at a time.
 | `37_InfixToPostfix.c` | Converts infix expressions with single-character operands and `+`, `-`, `*`, `/` to postfix using a stack |
 | `41_QueueUsingArray.c` | Linear array-based queue with `enqueue`, `dequeue`, `isEmpty`, and `isFull` |
 | `44_CircularQueue.c` | Circular array queue with `enqueue`, `dequeue`, `isEmpty`, and `isFull` |
+| `46_QueueUsingLinkedList.c` | Linked-list queue with front and rear pointers, enqueue, dequeue, and traversal |
+
 
 ## Compile and run
 
