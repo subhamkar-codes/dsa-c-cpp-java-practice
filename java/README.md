@@ -31,6 +31,8 @@ This folder contains Java versions of my Data Structures and Algorithms practice
 | `QueueUsingArray.java` | Linear array-based queue with `enqueue`, `dequeue`, `isEmpty`, `isFull`, `peekFront`, `count`, and `display` |
 | `CircularQueue.java` | Circular array queue with `enqueue`, `dequeue`, `isEmpty`, `isFull`, `peekFront`, `count`, and `display` |
 | `QueueUsingArray.java` | Linear array-based queue with `enqueue`, `dequeue`, `isEmpty`, `isFull`, `peekFront`, `count`, and `display` |
+| `DoubleEndedQueue.java` | Linear array deque with insertion and deletion at both ends, plus empty and full checks |
+
 
 Each Java file is a standalone program with its own `main` method.
 
@@ -97,6 +99,8 @@ Some Java versions include safety checks or corrections, noted in their source c
 - The circular queue leaves one array slot unused, so usable capacity is `arraySize - 1`. `peekFront`, `count`, and `display` are added Java features. `enqueue`, `dequeue`, and `peekFront` take O(1) time; `display` takes O(n); storage is O(arraySize).
 
 - `QueueUsingArray.java` follows the C program's linear queue behavior, so it does not reuse vacated array positions. It adds `peekFront`, `count`, and `display`; `enqueue` reports a full queue with `false`, while `dequeue` and `peekFront` throw `NoSuchElementException` when the queue is empty. Enqueue, dequeue, peek, and count take O(1) time; display takes O(n); storage is O(capacity).
+
+- The Java version returns `false` when insertion at the requested end has no space and throws `NoSuchElementException` on empty removal. It follows the C program's linear indexing. Each operation takes O(1) time and the array uses O(capacity) space.
 
 
 The delimiter-checking programs run with:
