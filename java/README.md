@@ -32,6 +32,7 @@ This folder contains Java versions of my Data Structures and Algorithms practice
 | `CircularQueue.java` | Circular array queue with `enqueue`, `dequeue`, `isEmpty`, `isFull`, `peekFront`, `count`, and `display` |
 | `QueueUsingArray.java` | Linear array-based queue with `enqueue`, `dequeue`, `isEmpty`, `isFull`, `peekFront`, `count`, and `display` |
 | `DoubleEndedQueue.java` | Linear array deque with insertion and deletion at both ends, plus empty and full checks |
+| `BubbleSort.java` | Dynamic input array, bubble sort, and early stopping with a boolean `isSorted` flag |
 
 
 Each Java file is a standalone program with its own `main` method.
@@ -75,6 +76,7 @@ Replace the class name with another program to run it. `ArrayADT` reads two inte
 - Encapsulated queue state, constructor validation, boolean enqueue results, and exceptions for empty-queue access
 - Circular array indexing with modulo, encapsulated state, constructor validation, and exceptions for empty-queue access
 - Encapsulated queue state, constructor validation, boolean enqueue results, and exceptions for empty-queue access
+- Runtime-sized arrays, `Scanner` input, swapping values, and the boolean early-exit check in bubble sort
 
 The manual implementations are included so I can learn how the algorithms work before relying on Java’s built-in collections.
 
@@ -102,6 +104,9 @@ Some Java versions include safety checks or corrections, noted in their source c
 
 - The Java version returns `false` when insertion at the requested end has no space and throws `NoSuchElementException` on empty removal. It follows the C program's linear indexing. Each operation takes O(1) time and the array uses O(capacity) space.
 
+- Worst-case time is O(n²), best-case time is O(n) for an already sorted input, and sorting uses O(1) extra space.
+
+
 
 The delimiter-checking programs run with:
 
@@ -120,5 +125,9 @@ java CircularQueue
 
 javac .\QueueUsingArray.java
 java QueueUsingArray
+
+javac .\BubbleSort.java
+java BubbleSort
+```
 
 ```
