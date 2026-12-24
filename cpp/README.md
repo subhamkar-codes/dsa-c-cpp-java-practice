@@ -10,6 +10,7 @@ C++ versions of my Java DSA practice programs. Each source file has its own `mai
 | `ArrayDeletion.cpp` | Delete by index using shifts |
 | `ArrayInsertion.cpp` | Insert by index using shifts |
 | `BinarySearch.cpp` | Binary search on sorted input |
+| `BubbleSort.cpp` | Runtime-sized input, optimized bubble sort, and boolean early stopping |
 | `CircularLinkedList.cpp` | Circular list insertion, deletion and traversal |
 | `CircularQueue.cpp` | Circular array queue |
 | `DoubleEndedQueue.cpp` | Linear deque with operations at both ends |
@@ -65,6 +66,7 @@ Replace the filename with the program you want to run. Compile one file at a tim
 - The linear queue and deque do not wrap around to reuse free slots.
 - Stack positions for peek and search start at 1 from the top. Array and list indexes start at 0.
 - Infix conversion supports single-character operands, parentheses and binary `+`, `-`, `*`, `/`.
+- Bubble sort reads its array length and values at runtime. Worst-case time is O(n²), best-case time is O(n) when the input is already sorted, and extra space is O(1).
 - `Problem2.cpp` is a placeholder. `Main.cpp` translates the IDE starter.
 - Linked structures use pointers to make node changes visible. Classes that own nodes clean them up when destroyed.
 
