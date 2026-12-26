@@ -33,7 +33,7 @@ This folder contains Java versions of my Data Structures and Algorithms practice
 | `QueueUsingArray.java` | Linear array-based queue with `enqueue`, `dequeue`, `isEmpty`, `isFull`, `peekFront`, `count`, and `display` |
 | `DoubleEndedQueue.java` | Linear array deque with insertion and deletion at both ends, plus empty and full checks |
 | `BubbleSort.java` | Dynamic input array, bubble sort, and early stopping with a boolean `isSorted` flag |
-
+| `InsertionSort.java` | Insertion sort with runtime-sized input and in-place key insertion |
 
 Each Java file is a standalone program with its own `main` method.
 
@@ -77,6 +77,7 @@ Replace the class name with another program to run it. `ArrayADT` reads two inte
 - Circular array indexing with modulo, encapsulated state, constructor validation, and exceptions for empty-queue access
 - Encapsulated queue state, constructor validation, boolean enqueue results, and exceptions for empty-queue access
 - Runtime-sized arrays, `Scanner` input, swapping values, and the boolean early-exit check in bubble sort
+- Runtime-sized arrays, `Scanner` input, and in-place sorting by shifting elements
 
 The manual implementations are included so I can learn how the algorithms work before relying on Java’s built-in collections.
 
@@ -105,6 +106,7 @@ Some Java versions include safety checks or corrections, noted in their source c
 - The Java version returns `false` when insertion at the requested end has no space and throws `NoSuchElementException` on empty removal. It follows the C program's linear indexing. Each operation takes O(1) time and the array uses O(capacity) space.
 
 - Worst-case time is O(n²), best-case time is O(n) for an already sorted input, and sorting uses O(1) extra space.
+-Insertion sort is stable. It takes O(n²) time in the average and worst cases, O(n) time when already sorted, and O(1) extra space.
 
 
 
@@ -128,6 +130,10 @@ java QueueUsingArray
 
 javac .\BubbleSort.java
 java BubbleSort
-```
+
+
+javac .\InsertionSort.java
+java InsertionSort
+
 
 ```
