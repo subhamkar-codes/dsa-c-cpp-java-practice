@@ -34,6 +34,7 @@ This folder contains Java versions of my Data Structures and Algorithms practice
 | `DoubleEndedQueue.java` | Linear array deque with insertion and deletion at both ends, plus empty and full checks |
 | `BubbleSort.java` | Dynamic input array, bubble sort, and early stopping with a boolean `isSorted` flag |
 | `InsertionSort.java` | Insertion sort with runtime-sized input and in-place key insertion |
+| `SelectionSort.java` | Selection sort with runtime-sized input and minimum selection on each pass |
 
 Each Java file is a standalone program with its own `main` method.
 
@@ -78,6 +79,8 @@ Replace the class name with another program to run it. `ArrayADT` reads two inte
 - Encapsulated queue state, constructor validation, boolean enqueue results, and exceptions for empty-queue access
 - Runtime-sized arrays, `Scanner` input, swapping values, and the boolean early-exit check in bubble sort
 - Runtime-sized arrays, `Scanner` input, and in-place sorting by shifting elements
+- Runtime-sized arrays, `Scanner` input, and in-place selection sort
+
 
 The manual implementations are included so I can learn how the algorithms work before relying on Java’s built-in collections.
 
@@ -107,6 +110,7 @@ Some Java versions include safety checks or corrections, noted in their source c
 
 - Worst-case time is O(n²), best-case time is O(n) for an already sorted input, and sorting uses O(1) extra space.
 -Insertion sort is stable. It takes O(n²) time in the average and worst cases, O(n) time when already sorted, and O(1) extra space.
+-Selection sort takes O(n²) time and O(1) extra space.
 
 
 
@@ -134,6 +138,10 @@ java BubbleSort
 
 javac .\InsertionSort.java
 java InsertionSort
+
+
+javac .\SelectionSort.java
+java SelectionSort
 
 
 ```
