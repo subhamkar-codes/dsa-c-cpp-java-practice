@@ -35,6 +35,7 @@ Each file is a separate program. Compile and run one at a time.
 | `47_DoubleEndedQueue.c` | Linear array deque with insertion and deletion at both ends, plus empty and full checks |
 | `51_BubbleSort.c` | Bubble sort with an early exit when a pass makes no swaps |
 | `53_InsertionSort.c` | Insertion sort by shifting larger values and inserting each key in order |
+| `55_SelectionSort.c` | Selection sort by finding and swapping the minimum value on each pass |
 
 ## Compile and run
 
@@ -85,4 +86,5 @@ Replace the source filename to compile another program. `timecomplx/problem2.c` 
 
 - The linear deque can run out of space at one end while space remains at the other. `isFull` checks whether both array boundaries are occupied.
 - The C example uses a fixed sample array. The Java and C++ versions read a runtime-sized array from input.
+- Selection sort uses O(n²) comparisons regardless of whether the input is already sorted. It uses O(1) extra space and the standard swap-based version is not stable.
 
