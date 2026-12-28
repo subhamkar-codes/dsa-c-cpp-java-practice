@@ -36,6 +36,7 @@ Each file is a separate program. Compile and run one at a time.
 | `51_BubbleSort.c` | Bubble sort with an early exit when a pass makes no swaps |
 | `53_InsertionSort.c` | Insertion sort by shifting larger values and inserting each key in order |
 | `55_SelectionSort.c` | Selection sort by finding and swapping the minimum value on each pass |
+| `56_QuickSort.c` | Recursive quicksort using the first item as the pivot |
 
 ## Compile and run
 
@@ -83,8 +84,9 @@ Replace the source filename to compile another program. `timecomplx/problem2.c` 
 - `37_InfixToPostfix.c` does not handle parentheses or whitespace. It treats every character other than `+`, `-`, `*`, and `/` as an operand, so it is intended for simple expressions with one-character operands.
 - `41_QueueUsingArray.c` implements a linear queue. Dequeued positions at the beginning are not reused; once `rear` reaches the final array index, the queue reports full even if earlier positions are vacant. The allocated array should also be released with `free(q.arr)` before `main` returns.
 - The C program demonstrates the optimized bubble sort on fixed sample arrays. The Java and C++ versions read the array length and values at runtime.
-
 - The linear deque can run out of space at one end while space remains at the other. `isFull` checks whether both array boundaries are occupied.
 - The C example uses a fixed sample array. The Java and C++ versions read a runtime-sized array from input.
 - Selection sort uses O(n²) comparisons regardless of whether the input is already sorted. It uses O(1) extra space and the standard swap-based version is not stable.
+- Quicksort is in-place and not stable. It has O(n log n) average time and O(n²) worst-case time. The first-element pivot can produce the worst case for already sorted or reverse-sorted input.
+- Quicksort is in-place and not stable. It has O(n log n) average time and O(n²) worst-case time. The first-element pivot can produce the worst case for already sorted or reverse-sorted input.
 
