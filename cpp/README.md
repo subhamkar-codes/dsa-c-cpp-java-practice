@@ -26,6 +26,7 @@ C++ versions of my Java DSA practice programs. Each source file has its own `mai
 | `ParenthesisMatching.cpp` | Match parentheses |
 | `Problem1.cpp` | Array sum and product |
 | `Problem2.cpp` | Placeholder for the empty Java source |
+| `QuickSort.cpp` | Recursive quicksort with runtime-sized input |
 | `QueueUsingArray.cpp` | Linear array queue |
 | `QueueUsingLinkedList.cpp` | Linked queue |
 | `SelectionSort.cpp` | In-place selection sort with runtime-sized input |
@@ -71,6 +72,7 @@ Replace the filename with the program you want to run. Compile one file at a tim
 - Bubble sort reads its array length and values at runtime. Worst-case time is O(n²), best-case time is O(n) when the input is already sorted, and extra space is O(1).
 - Insertion sort is stable, takes O(n²) average and worst-case time, O(n) best-case time, and O(1) extra space.
 - Selection sort takes O(n²) time and O(1) extra space. The standard swap-based version is not stable.
+- Quicksort is in-place and not stable. It has O(n log n) average time and O(n²) worst-case time. The first-element pivot can produce the worst case for already sorted or reverse-sorted input.
 - `Problem2.cpp` is a placeholder. `Main.cpp` translates the IDE starter.
 - Linked structures use pointers to make node changes visible. Classes that own nodes clean them up when destroyed.
 
