@@ -35,6 +35,7 @@ This folder contains Java versions of my Data Structures and Algorithms practice
 | `BubbleSort.java` | Dynamic input array, bubble sort, and early stopping with a boolean `isSorted` flag |
 | `InsertionSort.java` | Insertion sort with runtime-sized input and in-place key insertion |
 | `SelectionSort.java` | Selection sort with runtime-sized input and minimum selection on each pass |
+| `QuickSort.java` | Runtime-sized input and recursive in-place quicksort |
 
 Each Java file is a standalone program with its own `main` method.
 
@@ -80,6 +81,9 @@ Replace the class name with another program to run it. `ArrayADT` reads two inte
 - Runtime-sized arrays, `Scanner` input, swapping values, and the boolean early-exit check in bubble sort
 - Runtime-sized arrays, `Scanner` input, and in-place sorting by shifting elements
 - Runtime-sized arrays, `Scanner` input, and in-place selection sort
+- Runtime-sized arrays, `Scanner` input, recursion, and partitioning around a pivot
+
+
 
 
 The manual implementations are included so I can learn how the algorithms work before relying on Java’s built-in collections.
@@ -111,6 +115,7 @@ Some Java versions include safety checks or corrections, noted in their source c
 - Worst-case time is O(n²), best-case time is O(n) for an already sorted input, and sorting uses O(1) extra space.
 -Insertion sort is stable. It takes O(n²) time in the average and worst cases, O(n) time when already sorted, and O(1) extra space.
 -Selection sort takes O(n²) time and O(1) extra space.
+-Average time is O(n log n), worst-case time is O(n²). The recursive call stack uses O(log n) space on average and O(n) in the worst case.
 
 
 
